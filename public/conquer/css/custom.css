@@ -1,0 +1,19 @@
+/* === Sticky Header === */
+.header.navbar-fixed-top {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+/* === Sticky Sidebar === */
+.page-sidebar-wrapper {
+    position: fixed;
+    top: 50px; /* tinggi header */
+    bottom: 0;
+    left: 0;
+    overflow-y: auto;
+    z-index: 9998;
+    background: #2b3643;
+}
+
